@@ -1,0 +1,1 @@
+python -m analyse.diff --config config.yaml

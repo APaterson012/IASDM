@@ -1,0 +1,23 @@
+project:
+  name: IASDM
+
+scan:
+  targets:
+    - 127.0.0.1/32
+  ports:
+    - 8080
+  timeout_seconds: 0.2
+
+storage:
+  snapshots_dir: data/snapshots
+  reports_dir: data/reports
+
+alerts:
+  discord_enabled: false
+  min_severity: medium
+
+severity:
+  new_host: high
+  new_port: medium
+  removed_host: low
+  removed_port: low
